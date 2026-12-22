@@ -162,7 +162,7 @@ jobs:
           PY
           ./zyg record --dir /tmp/cross-os-work --agent "python3 /tmp/cross-os-agent.py" -o /tmp/cross-os-run.zip
       - name: Upload macOS bundle artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: macos-recorded-bundle
           path: |
